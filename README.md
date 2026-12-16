@@ -1,5 +1,7 @@
 # Awesome Voice AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**English** | [简体中文](./README_CN.md)
+
 > A curated list of **Voice AI, Speech & Audio Foundation Models** — ultra-low-latency TTS & voice cloning, real-time voice agent frameworks, streaming ASR, native speech-to-speech omni models, and AI music generation.
 >
 > **中文导览**：精选 **2025–2026 语音 AI 与多模态音频开源及前沿生态**：涵盖 1ms 端侧超轻量语音合成、零样本声音克隆、实时语音智能体框架、流式语音识别（ASR）、全模态音频模型与 AI 音乐编曲。
@@ -92,10 +94,20 @@
 - **[Phonon 开源超小语音模型：最小 12MB，1 毫秒开口离线克隆](https://www.blueleap.pro/news/phonon-small)** — Deep dive into Gradium Phonon 4.5M / 6.8M / 13M on-device TTS benchmarks & Rust deployment.
 - **[谷歌发布 Lyria 4：5 分钟编曲，哼唱成曲还能单改乐器](https://www.blueleap.pro/news/google-lyria-4)** — Technical walkthrough of Lyria 4's timestamped editing, stem swapping, and API specs.
 
+
+---
+
+## Related Awesome Lists
+
+- [Awesome-SkyDive](https://github.com/sleep2agi/Awesome-SkyDive) — OpenAI Skydive & open-source real-time voice + video-streaming desktop agents.
+- [Awesome-Decision-Models](https://github.com/sleep2agi/Awesome-Decision-Models) — System One / Decision Models, single-pass calibrated APIs, open-weight routers & tabular predictors.
+- [Awesome-Computer-Use](https://github.com/sleep2agi/Awesome-Computer-Use) — Desktop & mobile CUAs, GUI grounding models, OS harnesses, sandboxes & OSWorld benchmarks.
+- [Awesome-Browser-Use](https://github.com/sleep2agi/Awesome-Browser-Use) — Browser-Use agents, MCP/CLI browser drivers, headless/stealth infra & web extraction engines.
+
 ---
 
 ## License
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-To the extent possible under law, `s2agi` has waived all copyright and related or neighboring rights to this work.
+To the extent possible under law, **Sleep2AGI** has waived all copyright and related or neighboring rights to this work.
